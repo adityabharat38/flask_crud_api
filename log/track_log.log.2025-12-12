@@ -1,0 +1,4 @@
+{"timestamp": "[2025-Dec-12 19:14:24]", "username": "user", "userIP": "127.0.0.1", "reqtype": "GET", "url": "/?", "req_body": {}, "status": "404 NOT FOUND", "resp_body": null, "duration": "0:00:00.004050"}
+{"timestamp": "[2025-Dec-12 19:14:56]", "username": "user", "userIP": "127.0.0.1", "reqtype": "GET", "url": "/?", "req_body": {}, "status": "404 NOT FOUND", "resp_body": null, "duration": "0:00:00.004755"}
+{"timestamp": "[2025-Dec-12 19:15:07]", "username": "user", "userIP": "127.0.0.1", "reqtype": "GET", "url": "/?", "req_body": {}, "status": "404 NOT FOUND", "resp_body": null, "duration": "0:00:00"}
+{"timestamp": "[2025-Dec-12 19:15:29]", "username": "user", "userIP": "127.0.0.1", "reqtype": "GET", "url": "/?", "req_body": {}, "status": "404 NOT FOUND", "resp_body": null, "duration": "0:00:00"}

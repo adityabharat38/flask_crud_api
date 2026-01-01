@@ -1,0 +1,20 @@
+[2025-12-23 15:46:05,977] INFO in _internal - 97: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000 
+[2025-12-23 15:46:05,989] INFO in _internal - 97: [33mPress CTRL+C to quit[0m 
+[2025-12-23 15:46:05,993] INFO in _internal - 97:  * Restarting with stat 
+[2025-12-23 15:46:07,086] WARNING in _internal - 97:  * Debugger is active! 
+[2025-12-23 15:46:07,091] INFO in _internal - 97:  * Debugger PIN: 347-072-411 
+[2025-12-23 16:45:28,557] INFO in _internal - 97: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000 
+[2025-12-23 16:45:28,557] INFO in _internal - 97: [33mPress CTRL+C to quit[0m 
+[2025-12-23 16:45:28,574] INFO in _internal - 97:  * Restarting with stat 
+[2025-12-23 16:45:29,421] WARNING in _internal - 97:  * Debugger is active! 
+[2025-12-23 16:45:29,427] INFO in _internal - 97:  * Debugger PIN: 347-072-411 
+[2025-12-23 16:45:39,652] INFO in _internal - 97: 127.0.0.1 - - [23/Dec/2025 16:45:39] "[33mGET /get HTTP/1.1[0m" 404 - 
+[2025-12-23 16:45:42,019] INFO in _internal - 97: 127.0.0.1 - - [23/Dec/2025 16:45:42] "[33mGET /get HTTP/1.1[0m" 404 - 
+[2025-12-23 16:45:58,004] INFO in _internal - 97: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000 
+[2025-12-23 16:45:58,006] INFO in _internal - 97: [33mPress CTRL+C to quit[0m 
+[2025-12-23 16:45:58,006] INFO in _internal - 97:  * Restarting with stat 
+[2025-12-23 16:45:59,007] WARNING in _internal - 97:  * Debugger is active! 
+[2025-12-23 16:45:59,023] INFO in _internal - 97:  * Debugger PIN: 347-072-411 

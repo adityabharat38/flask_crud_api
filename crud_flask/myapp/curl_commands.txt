@@ -1,0 +1,18 @@
+1) creating users 
+curl -X PUT http://127.0.0.1:5000/users/1 \
+-H "Content-Type: application/json" \
+-d '{"name": "Aman Kumar", "email": "aman.kumar@example.com"}'
+
+route -> users/   saame for viewing all users.
+->using curl we inserrt data and also view using curl get method
+
+2) delete user 
+curl -X DELETE http://127.0.0.1:5000/users/1
+
+3) update user 
+curl -X PUT http://127.0.0.1:5000/users/1 \
+-H "Content-Type: application/json" \
+-d '{"name": "Aman Kumar", "email": "aman.kumar@example.com"}'
+
+4) get all users 
+curl -X GET http://127.0.0.1:5000/users

@@ -1,0 +1,2 @@
+{"timestamp": "[2025-Dec-23 16:45:39]", "username": "user", "userIP": "127.0.0.1", "reqtype": "GET", "url": "/get?", "req_body": {}, "status": "404 NOT FOUND", "resp_body": null, "duration": "0:00:00.003640"}
+{"timestamp": "[2025-Dec-23 16:45:42]", "username": "user", "userIP": "127.0.0.1", "reqtype": "GET", "url": "/get?", "req_body": {}, "status": "404 NOT FOUND", "resp_body": null, "duration": "0:00:00.000998"}
